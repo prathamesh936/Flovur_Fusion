@@ -8,7 +8,7 @@ function SmartBites() {
   const [error, setError] = useState('');
   const [recipes, setRecipes] = useState([]);
 
-  const API_KEY = 'AIzaSyAEJ3gcc3z2OjBH1bbwLv5FzhS5epto6vg'; // Replace with your actual API key
+  const API_KEY = 'API_Key'; // Replace with your actual API key
   const genAI = new GoogleGenerativeAI(API_KEY);
   const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
 
